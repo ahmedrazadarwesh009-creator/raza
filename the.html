@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <script src="https://code.jquery.com/jquery-3.7.1.js"
+  integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+  crossorigin="anonymous"></script>
+          <!-- jQuery UI CSS -->
+    <link rel="stylesheet"
+          href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+    <!-- jQuery UI JS -->
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+</head>
+<style>
+#drog {
+   width: 100px;
+   height: 100px;
+   border: 2px dashed aqua;
+   margin-top: 20px;
+   text-align: center;
+   line-height: 100px;
+   cursor: move;
+}
+#box {
+    width: 60%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #c7a5a5;
+    border: 2px solid #333;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+#box p {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #19eb06;
+    border-left: 4px solid #00a2ff;
+    font-weight: bold;
+    color: #007bff;
+}
+
+</style>
+
+<body>
+<div id="drag">drag me</div>
+<script>
+    $("#drag").draggable();
+</script>
+
+
+<div id="tabs">
+<ul>
+    <li><a href="#t1">Tabs 1</a></li>
+    <li><a href="#t2">Tabs 2</a></li>
+     <li><a href="#t3">Tabs 3</a></li>
+
+</ul>
+
+<div id="t1">Javascript</div>
+<div id="t2">youtube</div>
+<div id="t3">tiktok</div>
+
+</div>
+<script>
+    $("#tabs").tabs();
+</script>
+
+<div id="acc">
+<h3>ahmed</h3>
+<div>ahmed raza</div>
+
+<h3>hania</h3>
+<div>hania </div>
+</div>
+
+<script>
+    $("#acc").accordion();
+</script>
+
+  <input type="text" id="date">
+<script>
+    $("#date").datepicker();
+</script>
+
+
+    <div id="box">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+        industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled
+        it to make a type specimen book.</div>
+        <script>
+            let div = document.getElementById("box");
+            let p = document.createElement("p");
+            p.innerText = "Hello DOM";
+            div.append(p);
+        </script>
+
+        <div id="box">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+        industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled
+        it to make a type specimen book..</div>
+        <p id="para">Hello</p>
+        <script>
+            let parent = document.getElementById("box");
+            let child = document.getElementById("para");
+
+            parent.removeChild(child);
+        </script>
+<div id="box">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+        industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled
+        it to make a type specimen book..</div>
+        <p id="para">Hello</p>
+
+<script>
+           let p = document.createElement("p");
+           p.innerText = "New paragraph";
+
+           let parent = document.getElementById("box");
+           let p1 = document.getElementById("old");
+
+           parent.replacechild(p,p1);
+        </script>
+</body>
+</html>
